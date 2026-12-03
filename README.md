@@ -123,15 +123,15 @@ const result = await groqCascade({
 |---|---|---|---|
 | `apiKey` | `string` | required | Groq API key |
 | `user` | `string` | required | User message |
-| `system` | `string` | — | System prompt |
-| `messages` | `CascadeMessage[]` | — | Full messages array (overrides system + user) |
+| `system` | `string` | none | System prompt |
+| `messages` | `CascadeMessage[]` | none | Full messages array (overrides system + user) |
 | `models` | `string[]` | 6-model default | Models to try in order |
 | `maxTokens` | `number` | `1024` | Max tokens per attempt |
 | `temperature` | `number` | `0.4` | Sampling temperature |
 | `minLength` | `number` | `40` | Min response chars before treating as failure |
 | `timeoutMs` | `number` | `12000` | Per-model timeout in ms |
-| `fallback` | `string` | — | Returned if all models fail (instead of throwing) |
-| `onModelFailure` | `fn(model, err)` | — | Called on each failure |
+| `fallback` | `string` | none | Returned if all models fail (instead of throwing) |
+| `onModelFailure` | `fn(model, err)` | none | Called on each failure |
 
 ### `groqCascadeJson<T>(options)` → `Promise<{ data: T, model: string, attempts: number }>`
 
