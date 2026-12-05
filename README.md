@@ -2,6 +2,8 @@
 
 # groq-cascade
 
+**Free 72-hour trial, live now:** claim your trial key at https://zambo.dev/pricing/#free-trial and run one real job right away (the 72-hour clock starts at your first work call). No card needed. After the trial, a $0.99 Day Pass finishes the day, and $29 covers the month.
+
 A resilient multi-model fallback chain for the Groq API. When one model fails, it tries the next. Users always get a response.
 
 Built from production infrastructure at [zambo.dev](https://zambo.dev), powering 17 AI products since 2026.
